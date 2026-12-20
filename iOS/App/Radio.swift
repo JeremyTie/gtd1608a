@@ -1344,7 +1344,7 @@ final class Radio: NSObject, ObservableObject, CBCentralManagerDelegate, CBPerip
     private func sessionReport()->SessionLog {
         let links:[Int] = linkedPairs.sorted().map { $0*2+1 }
         return SessionLog(
-            version:"iOS 0.4.1",status:status,events:history,linkedPairStarts:links,
+            version:"iOS 0.4.2",status:status,events:history,linkedPairStarts:links,
             verifiedGroups:demo ? 0 : verifiedWrites,idleDiagnostic:diagnostic,
             presetLabelsRead:sessionNames.count,presetNames:sessionNames,
             storedTunesDownloaded:downloaded,nameChecks:nameChecks.sorted(),

@@ -59,11 +59,16 @@ def install():
         log=root/"iPhone-build.log"
         with log.open('w') as stream:
             result=sp.run(build,stdout=stream,stderr=sp.STDOUT)
+        transcript=log.read_text(errors="replace")
+        diagnostics=[line for line in transcript.splitlines()
+                     if re.search(r"(?i)(?:^|\s)(?:warning|error|fatal error):",line)]
+        if diagnostics:
+            print("\n".join(diagnostics[:25]))
         if result.returncode:
-            print(log.read_text(errors="replace")[-1800:])
+            print(transcript[-1800:])
             fallback("Build failed. See iPhone-build.log for details.")
-        if re.search(r"(?im)(?:^|\s)(?:warning|error|fatal error):",log.read_text(errors="replace")):
-            print("Build diagnostics found. Installation stopped. Review iPhone-build.log.")
+        if diagnostics:
+            print("Xcode finished with diagnostics. Installation stopped. See iPhone-build.log.")
             raise SystemExit(1)
         app=Path(work)/"Build/Products/Debug-iphoneos/GTDStudio.app"
         if not app.is_dir():fallback("Xcode did not produce the expected device build.")

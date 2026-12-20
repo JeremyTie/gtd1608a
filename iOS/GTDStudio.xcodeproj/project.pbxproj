@@ -5,6 +5,17 @@
 	};
 	objectVersion = 56;
 	objects = {
+		AB8AB21516284D079310BC01 = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "wrapper.framework";
+			name = "AppIntents.framework";
+			path = "System/Library/Frameworks/AppIntents.framework";
+			sourceTree = "SDKROOT";
+		};
+		AB8AB21516284D079310BC02 = {
+			isa = "PBXBuildFile";
+			fileRef = "AB8AB21516284D079310BC01";
+		};
 		89E1FD6268CC0F221A2BE178 = {
 			isa = "XCBuildConfiguration";
 			name = "Debug";
@@ -57,8 +68,8 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon";
 				CODE_SIGN_STYLE = "Automatic";
-				CURRENT_PROJECT_VERSION = "10";
-				MARKETING_VERSION = "0.4.1";
+				CURRENT_PROJECT_VERSION = "11";
+				MARKETING_VERSION = "0.4.2";
 				GENERATE_INFOPLIST_FILE = "NO";
 				INFOPLIST_FILE = "App/Info.plist";
 				PRODUCT_BUNDLE_IDENTIFIER = "com.jeremytie.gtdstudio.phone";
@@ -77,8 +88,8 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon";
 				CODE_SIGN_STYLE = "Automatic";
-				CURRENT_PROJECT_VERSION = "10";
-				MARKETING_VERSION = "0.4.1";
+				CURRENT_PROJECT_VERSION = "11";
+				MARKETING_VERSION = "0.4.2";
 				GENERATE_INFOPLIST_FILE = "NO";
 				INFOPLIST_FILE = "App/Info.plist";
 				PRODUCT_BUNDLE_IDENTIFIER = "com.jeremytie.gtdstudio.phone";
@@ -180,7 +191,7 @@
 		};
 		AF2C7B4CA07AE6C74D261BC7 = {
 			isa = "PBXGroup";
-			children = ("A1F13B3BC20A296E08C212BE","FBDC4F23F93125BBEEAE800C",);
+			children = ("AB8AB21516284D079310BC01","A1F13B3BC20A296E08C212BE","FBDC4F23F93125BBEEAE800C",);
 			sourceTree = "<group>";
 		};
 		2EB56BE3C2D93CDAB0C52E67 = {
@@ -192,7 +203,7 @@
 		AF39DD055C3EF8226FBE929D = {
 			isa = "PBXFrameworksBuildPhase";
 			buildActionMask = 2147483647;
-			files = ();
+			files = ("AB8AB21516284D079310BC02",);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		87DF60DE337FB58864343E39 = {

@@ -5,7 +5,7 @@ An independent Bluetooth LE tuner for the Blaupunkt GTD 1608 A. Explore the offl
 | Platform | Source | Build |
 | --- | --- | --- |
 | macOS 13+ | [Mac 0.11.1](macOS/) | Run `bash macOS/Build.command` on a Mac with Apple Command Line Tools. |
-| iOS 17+ | [iPhone 0.4.1](iOS/) | With full Xcode installed, run `bash iOS/Build.command`. Select your signing team and phone in Xcode, then press Command-R. |
+| iOS 17+ | [iPhone 0.4.2](iOS/) | With full Xcode installed, run `bash iOS/Build.command`. Select your signing team and phone in Xcode, then press Command-R. |
 
 Both apps support 31 EQ bands on each of eight outputs, linked pairs, single-step EQ reset and undo, A/B gain comparison, master volume, Noise grades, and verified BLE writes. See the [Mac guide](macOS/README.md) or [iPhone guide](iOS/README.md) for backup and recovery.
 

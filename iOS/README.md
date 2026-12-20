@@ -1,4 +1,4 @@
-# GTD Studio for iPhone · 0.4.1
+# GTD Studio for iPhone · 0.4.2
 
 ## Strict build checks
 
